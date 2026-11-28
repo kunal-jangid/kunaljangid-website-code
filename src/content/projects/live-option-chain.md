@@ -1,16 +1,17 @@
 ---
-title: Live Option Chain Pipeline (LOCA)
-subtitle: 07 // Personal Project // FinTech & Data Pipelines
+title: Live Option Chain Analyzer (LOCa)
+subtitle: 05 // Personal Project // FinTech & Data Pipelines
 tags:
+  - Python
   - Flask
   - Pandas
+  - NumPy
   - Matplotlib
   - NSE India API
-  - Legacy Project
-friction: Manually processing multi-strike options data matrices on high-volatility trading days is chaotic and messy.
-fix: Assembled an internal real-time data parser to scrape structural index arrays straight from NSE India feeds and pipe them through Pandas dataframes.
-payoff: Condenses scattered volume open interest variables into a single, clean visual dashboard so options traders can track volume trends on a clear line.
+friction: Manually tracking multi-strike derivatives option chain matrices during high-volatility market sessions is chaotic and prone to misinterpretation.
+fix: Engineered an automated NSE India derivatives data fetcher, Pandas/NumPy processing pipeline, and Flask analytics portal calculating open-interest trends and volume distributions for NIFTY, BANKNIFTY, and FINNIFTY contracts.
+payoff: Delivers clear tabular analytics and visual open-interest trend charts, enabling options traders to spot volume shifts and institutional buildup in real time.
 order: 8
 ---
 
-My very first open-source project, pulling options trading matrices into direct analytics displays.
+Automated real-time NSE derivatives ingestion pipeline, Pandas analytics engine, and interactive Open Interest visualization portal.

@@ -1,16 +1,16 @@
 ---
-title: Autonomous Quantitative Analysis Dashboard
-subtitle: 04 // Personal Project // Systems & Automation
+title: AI Quantitative Trading Dashboard
+subtitle: 06 // Personal Project // Autonomous Systems & Market Intelligence
 tags:
   - Python
   - Ollama
-  - Gemma 3
+  - Polymarket API
   - TradingView API
-  - Work in Progress
-friction: Processing highly fragmented geopolitical event markets and news streams in real-time to uncover an actionable trading alpha vector.
-fix: Engineered a modular quantitative Python data pipeline cross-referencing real-time prediction odds with news API data, executing sentiment analysis using localized LLM nodes and TradingView indicator streams.
-payoff: Builds a completely automated, asynchronous analysis engine providing objective sentiment ratings and technical signals before trade orchestration.
-order: 5
+  - Macro Intelligence
+friction: Processing highly fragmented geopolitical event predictions and breaking macro news in real time to identify actionable sectoral trading opportunities.
+fix: Built a quantitative market intelligence pipeline combining prediction market probabilities from Polymarket, local LLM news synthesis via Ollama, and TradingView charting into an autonomous sectoral screener.
+payoff: Delivers continuous, objective sentiment and macro-event scoring to uncover sectoral market vectors ahead of traditional financial news cycles.
+order: 9
 ---
 
-Developed a localized AI model sentiment evaluation flow using localized pipelines for financial indicator predictions.
+Quantitative market intelligence dashboard synthesizing Polymarket prediction odds, local LLM news analysis via Ollama, and TradingView indicators.

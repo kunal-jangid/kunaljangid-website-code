@@ -139,7 +139,7 @@ export default function TerminalCLI({ autoBootContact = false }: TerminalCLIProp
         break;
       case 'about':
         newHistory.push({
-          text: 'Kunal Jangid: Software Engineer at OSTTRA. Building high-performance quantitative fintech systems.',
+          text: 'Kunal Jangid: Associate Software Engineer at OSTTRA. Building high-performance quantitative fintech systems, modernizing post-trade platforms, and engineering low-allocation architectures.',
           type: 'output',
         });
         break;

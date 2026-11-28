@@ -1,15 +1,16 @@
 ---
-title: High-Throughput Archival & CSP Security Remediation
-subtitle: 02 // Enterprise System // Data Infrastructure
+title: High-Scale PL/SQL Purge & CSP Security Remediation
+subtitle: 01 // Enterprise System // Data Infrastructure & Security
 tags:
   - Java 8
-  - Monolithic Architecture
-  - Security (CSP)
+  - Spring Boot
   - PL/SQL
-friction: Production databases were bogged down by hundreds of millions of legacy records, while frontend assets failed strict enterprise Content Security Policy (CSP) scans.
-fix: Engineered a performant, multi-threaded Java 8 archival process directly within the core monolith to cleanly archive 500M+ historical records. Simultaneously refactored legacy JSP/JS files to eliminate cross-origin vulnerabilities and inline script injections.
-payoff: Delivered an 85% drop in operational search latency and brought core Equities modules into strict corporate security compliance.
-order: 3
+  - OracleDB
+  - Security (CSP)
+friction: Enterprise production databases were bogged down by hundreds of millions of legacy records degrading transaction speeds, while legacy frontends failed strict enterprise Content Security Policy (CSP) audits.
+fix: Executed a zero-downtime live PL/SQL purge of ~500M historical records while maintaining retention compliance, optimizing tablespaces, and rebuilding indexes. Simultaneously eliminated eval() and inline scripts across legacy modules to enforce strict corporate CSP compliance.
+payoff: Improved transactional query performance by 85%, brought core modules into strict security compliance, and slashed operational database storage footprints.
+order: 4
 ---
 
-Clearing legacy data bloat and cleaning inline code scripting variables brought the system up to modern speed and strict corporate security standard compliance rules.
+Zero-downtime live PL/SQL purge of ~500M records paired with strict CSP security hardening across core enterprise modules.

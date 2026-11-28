@@ -1,15 +1,16 @@
 ---
-title: Proprietary Blotter Migration to AG-Grid
-subtitle: 03 // Enterprise System // UI Modernization
+title: Proprietary Blotter Migration to AG-Grid & S&P Market Feed
+subtitle: 04 // Enterprise System // Financial UI & Ingestion Pipelines
 tags:
   - AG-Grid
-  - Custom Cell Renderers
-  - State Management
+  - Spring Boot
+  - Market Data
+  - Kafka
   - Performance Optimization
-friction: The platform relied on a restrictive, undocumented in-house library (smart-blotter) that caused rendering bottlenecks during high-volume trade sessions.
-fix: Led the complete decommissioning of the legacy library, migrating 5-7 major application screens to a standardized ag-grid architecture with custom cell renderers and persistent local-storage state.
-payoff: Unlocked advanced multi-sort and fuzzy-search features requested by major clearing firms while stripping thousands of lines of fragile, custom UI code.
-order: 4
+friction: The platform suffered from rendering bottlenecks during peak trading sessions due to an unmaintained internal blotter, while market data ingestion feeds frequently failed under brittle entity relationships.
+fix: Decommissioned the legacy blotter, migrating 5-7 core application screens to a standardized AG-Grid architecture with custom cell renderers and persistent state. Re-architected a broken S&P market data ingestion pipeline with strict entity dependency mapping (Company → Security → Trading Item).
+payoff: Unlocked advanced multi-sort and fuzzy-search for clearing firms while guaranteeing resilient market data ingestion into post-trade workflows.
+order: 7
 ---
 
-Decommissioned standard blotters for clearing firms, shifting layout setups and configurations to optimized AG-Grid cells with native memory buffering.
+Decommissioned legacy blotters for AG-Grid across clearing screens and re-architected S&P market data ingestion pipelines.

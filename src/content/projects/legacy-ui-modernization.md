@@ -1,15 +1,16 @@
 ---
-title: Legacy Enterprise UI Modernization (Equities)
-subtitle: 01 // Enterprise System // UI Modernization
+title: Multi-Stage Angular Migration (Traiana EQ & FXBA)
+subtitle: 02 // Enterprise System // UI Modernization & CI/CD
 tags:
   - Angular 20
-  - AI-Assisted Development
-  - Architecture Refactoring
-  - CI/CD Pipelines
-friction: Core monolithic Java services were tightly coupled to an obsolete Angular.js 1.3 frontend, creating massive security risks and blocking modern CI/CD pipelines.
-fix: Led a 20-generation architectural leap from Angular.js 1.3 directly to Angular 20. Leveraged AI-assisted workflows to map undocumented dependencies and maintain strict 1:1 feature parity.
-payoff: Cleared a decade of technical debt, unblocked the backend engineering teams, and radically reduced browser memory footprint for high-frequency trading clients.
-order: 2
+  - Angular 21
+  - AngularJS
+  - Vite / Esbuild
+  - GitHub Actions
+friction: Mission-critical trading modules were burdened by 20-generation-old AngularJS 1.3 debt and legacy Angular 11 dependencies, blocking modern CI/CD pipelines and posing security vulnerabilities.
+fix: Led end-to-end migrations upgrading Traiana EQ from AngularJS 1.3 to Angular 20 and FXBA/Affirmation UIs from Angular 11 to 21. Replaced Webpack builds with Vite/Esbuild pipelines, migrated CI/CD workflows from GitLab to GitHub Actions, and leveraged Gemini CLI agentic workflows for codebase mapping.
+payoff: Cleared a decade of technical debt, boosted feature delivery velocity by ~40%, resolved ~20 release-blocking UI defects in two weeks, and slashed client-side memory overhead.
+order: 5
 ---
 
-Migrating from a legacy AngularJS architecture to modern Angular required careful dependency mapping, state translation, and performance tuning.
+End-to-end framework leap upgrading legacy post-trade UIs to modern Angular 20 and 21 with Vite/Esbuild build pipelines.

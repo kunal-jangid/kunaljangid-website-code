@@ -1,15 +1,16 @@
 ---
-title: Desktop Pets
-subtitle: 01 // Frontline Personal Project // Win32 Interop & Systems Architecture
+title: Creature (Desktop Pets)
+subtitle: 02 // Frontline Personal Project // Win32 Interop & .NET Architecture
 tags:
-  - C# / WPF
+  - C#
+  - .NET
   - Win32 API
-  - FSM Physics
-  - Aseprite JSON
-friction: Standard productivity apps are lifeless, and traditional desktop widget overlays often block mouse clicks or suffer from massive CPU bloat.
-fix: Engineered a lightweight, zero-allocation ~60Hz simulation loop using CompositionTarget.Rendering, combined with advanced Win32 interop hooks (WM_NCHITTEST) for true pixel-perfect click-through transparency across multi-monitor setups.
-payoff: Delivers snappy, autonomous pixel-art companions (Bunny, Gorgon, Werewolf) that roam your screen with sub-1% CPU usage and full system tray management.
-order: 1
+  - System Tray
+  - Winget
+friction: Standard productivity tools are sterile, while legacy virtual desktop pet overlays hijack mouse focus, cause click-through interruptions, or suffer from heavy CPU overhead.
+fix: Engineered a native Windows desktop companion application that spawns animated pixel-art pets (Bunny, Gorgon, Werewolf) along the user's taskbar. Built with true Win32 click-through window transparency (WM_NCHITTEST), cursor interaction physics, multi-pet spawning, dynamic scaling (1.0x to 4.0x), and sub-1% CPU usage.
+payoff: Delivered a non-intrusive desktop companion with custom naming, hover tags, state machine pause/freeze controls, published via Windows Package Manager (winget install KunalJangid.DesktopPets).
+order: 2
 ---
 
-Lightweight, interactive pixel-art companions for your Windows desktop featuring custom state-machine physics and transparent overlay rendering.
+Lightweight native Windows desktop pixel-art companions featuring full click-through transparency, physics simulations, and Winget package distribution.
